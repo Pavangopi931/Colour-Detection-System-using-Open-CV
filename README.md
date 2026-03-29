@@ -147,7 +147,7 @@ This project is licensed under the MIT License.
 
 ## 💡 Author
 
-**Your Name**
+**Pavan Gopi Nadh Ganapathi**
 
 Feel free to connect and contribute!
 
